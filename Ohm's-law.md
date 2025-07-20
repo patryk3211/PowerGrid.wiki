@@ -1,0 +1,1 @@
+In its most basic form, Ohm's law states that the electric current through a conductor is directly proportional to the voltage across it. This ratio is called resistance. 
